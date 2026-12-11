@@ -30,12 +30,14 @@ Construir una **placa de carga y protección para una celda 18650** (3,7 V nomin
 
 ## Adaptaciones respecto al original (Cyclone-92 )
 
-| Aspecto             | Referencia Cyclone-92            | Este TP                                                       |
-|---------------------|----------------------------------|---------------------------------------------------------------|
-| Conector de entrada | Micro-USB / pads según su módulo | **USB-C receptáculo**, solo **VBUS + GND** (CC sin uso, `NC`) |
-| Pasivos             | Según su BOM                     | **0805**, homogeneizados                                      |
-| Software            | KiCad (versión del autor)        | **KiCad 10**, esquemático por bloques funcionales             |
-| Huellas / 3D        | Según su repo                    | A completar en fases posteriores del TP                       |
+| Aspecto             | Referencia Cyclone-92            | Este TP                                                             |
+|---------------------|----------------------------------|---------------------------------------------------------------------|
+| Conector de entrada | Micro-USB / pads según su módulo | **USB-C receptáculo**, solo **VBUS + GND** (CC sin uso, `NC`)       |
+| Pasivos             | Según su BOM                     | **0805**, homogeneizados                                            |
+| Software            | KiCad (versión del autor)        | **KiCad 10**, esquemático por bloques funcionales                   |
+| Celda               | Pads para cables                 | **Porta pilas 18650** Keystone 1042, en la cara superior            |
+| Huellas / 3D        | Según su repo                    | Bibliotecas de KiCad, modelos 3D en `pcb/battery-charger/3dmodels/` |
+| Mecánica            | Sin agujeros ni fiduciales       | 4 agujeros M3 y 4 fiduciales                                        |
 
 El esquemático KiCad de referencia se guardó en este directorio como `referencia-cyclone92.kicad_sch` (copia tomada del
 repositorio citado en la fecha de armado de esta carpeta).
