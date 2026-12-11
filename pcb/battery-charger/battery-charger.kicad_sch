@@ -2461,22 +2461,10 @@
 		(uuid "205f1943-f9c3-4e1e-95f7-a78446b5d80c")
 	)
 	(junction
-		(at 69.85 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3ac07b7e-590a-4025-b518-7b88de8dd158")
-	)
-	(junction
 		(at 85.09 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64334d8f-55fe-4f65-9d07-fd4efe03d3bd")
-	)
-	(junction
-		(at 66.04 160.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "886abd19-dc50-4903-a6fa-7a098140acd8")
 	)
 	(junction
 		(at 179.07 35.56)
@@ -2489,12 +2477,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "acf061f8-050e-4cfd-81a2-a82777c271b0")
-	)
-	(junction
-		(at 66.04 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb7a8c09-ddb6-44a1-b293-0e562a2046fc")
 	)
 	(junction
 		(at 92.71 109.22)
@@ -2532,11 +2514,15 @@
 		(color 0 0 0 0)
 		(uuid "f88655a9-7a01-494b-a18a-6a162573bc66")
 	)
-	(junction
-		(at 85.09 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fb6f3818-5e0e-4adb-b25f-9389e4882900")
+	(wire
+		(pts
+			(xy 85.09 130.81) (xy 88.9 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e21f4f49-3c17-4254-820b-070565ca79d3")
 	)
 	(no_connect
 		(at 78.74 50.8)
@@ -2545,16 +2531,6 @@
 	(no_connect
 		(at 78.74 53.34)
 		(uuid "4fbe8358-2999-4adf-9198-fd627810d59c")
-	)
-	(wire
-		(pts
-			(xy 69.85 139.7) (xy 69.85 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10cccd7f-2ab0-4987-bdec-b7b04ea91222")
 	)
 	(wire
 		(pts
@@ -2615,26 +2591,6 @@
 			(type default)
 		)
 		(uuid "1f71a4e5-b4f2-4f4c-a5a9-58eab8611a7b")
-	)
-	(wire
-		(pts
-			(xy 49.53 162.56) (xy 66.04 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fa72346-2c71-4caa-9e4c-8c62f4313cfa")
-	)
-	(wire
-		(pts
-			(xy 71.12 109.22) (xy 71.12 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23f3cb17-1a19-40f7-bd2a-b975d38b060f")
 	)
 	(wire
 		(pts
@@ -2708,16 +2664,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 130.81) (xy 85.09 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "48442912-b374-4b6c-826d-b96622660b20")
-	)
-	(wire
-		(pts
 			(xy 96.52 55.88) (xy 96.52 72.39)
 		)
 		(stroke
@@ -2788,16 +2734,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 162.56) (xy 66.04 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70a8d3a6-3cae-4e7c-b11d-7771a35df864")
-	)
-	(wire
-		(pts
 			(xy 205.74 43.18) (xy 205.74 35.56)
 		)
 		(stroke
@@ -2848,16 +2784,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 160.02) (xy 66.04 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7912b647-2dab-4f4c-9de2-02d7339111c5")
-	)
-	(wire
-		(pts
 			(xy 184.15 121.92) (xy 184.15 135.89)
 		)
 		(stroke
@@ -2865,16 +2791,6 @@
 			(type default)
 		)
 		(uuid "8021b419-838d-4095-9633-c1039a8aee80")
-	)
-	(wire
-		(pts
-			(xy 71.12 107.95) (xy 49.53 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80880299-bc2d-4455-b48e-3c08423ad2b1")
 	)
 	(wire
 		(pts
@@ -3078,16 +2994,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 107.95) (xy 49.53 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7e872ed-cb20-4d3e-a119-a2e6cf5a3279")
-	)
-	(wire
-		(pts
 			(xy 71.12 130.81) (xy 71.12 129.54)
 		)
 		(stroke
@@ -3145,16 +3051,6 @@
 			(type default)
 		)
 		(uuid "cd5753f8-a5bc-47f1-a2fc-b46dd6f7713d")
-	)
-	(wire
-		(pts
-			(xy 66.04 160.02) (xy 68.58 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce0dca58-3f56-45a7-a175-142692793047")
 	)
 	(wire
 		(pts
@@ -3630,84 +3526,6 @@
 			(project "battery-charger"
 				(path "/7876485e-db87-4332-b590-39e5e422cf56"
 					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 92.71 125.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1b6f55f9-2308-47d7-91c6-89f13afce575")
-		(property "Reference" "#PWR06"
-			(at 92.71 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 92.71 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c2901259-97f0-4b45-a310-5f249af2f7f3")
-		)
-		(instances
-			(project "battery-charger"
-				(path "/7876485e-db87-4332-b590-39e5e422cf56"
-					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -4794,7 +4612,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 66.04 162.56 0)
+		(at 76.2 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4805,7 +4623,7 @@
 		(fields_autoplaced yes)
 		(uuid "695d632f-8653-4575-8640-4adcb5020c2e")
 		(property "Reference" "#PWR07"
-			(at 66.04 168.91 0)
+			(at 76.2 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4816,7 +4634,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 66.04 167.64 0)
+			(at 76.2 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4826,7 +4644,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 162.56 0)
+			(at 76.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4837,7 +4655,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 162.56 0)
+			(at 76.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4848,7 +4666,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 66.04 162.56 0)
+			(at 76.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6125,6 +5943,256 @@
 			(project "battery-charger"
 				(path "/7876485e-db87-4332-b590-39e5e422cf56"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 71.12 109.22) (xy 71.12 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "205ee1c2-066d-455f-8547-2e1c1a85f3fa")
+	)
+	(wire
+		(pts
+			(xy 71.12 105.41) (xy 66.04 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8f29bc4-9993-413b-a4dd-dfa9c8b34c49")
+	)
+	(global_label "BAT-"
+		(shape passive)
+		(at 66.04 105.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4751ab66-e98d-457b-a858-cb93e3949017")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 69.85 139.7) (xy 69.85 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24c78156-7cb1-4691-8960-6900fa92d745")
+	)
+	(wire
+		(pts
+			(xy 69.85 137.16) (xy 76.2 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50bf972b-6599-4b1a-8adb-dfac925ae16f")
+	)
+	(wire
+		(pts
+			(xy 92.71 125.73) (xy 92.71 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3287fe17-0d59-4e98-b6b1-0d96480cc4ab")
+	)
+	(junction
+		(at 92.71 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0497565a-a0c8-4292-b6bf-7c4da973fb9b")
+	)
+	(junction
+		(at 100.33 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f843235-5cfb-43f1-8abc-aa697d25cf14")
+	)
+	(no_connect
+		(at 64.77 160.02)
+		(uuid "8694476a-21ec-47a6-8e66-2c9b57fd5b28")
+	)
+	(no_connect
+		(at 68.58 160.02)
+		(uuid "db20245a-7f74-42ea-bceb-1972e7c8cea8")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "97d8b487-1925-41fe-a30a-91a64a66303a")
+		(property "Reference" "#PWR08"
+			(at 88.9 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.805 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0fa646a8-2b67-4de5-8689-5f2785239dd1")
+		)
+		(instances
+			(project "battery-charger"
+				(path "/7876485e-db87-4332-b590-39e5e422cf56"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 100.33 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "84248ff7-685c-4cba-92ac-662d1f6b7322")
+		(property "Reference" "#FLG04"
+			(at 100.33 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 100.33 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 100.33 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 100.33 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c8df138-0eda-4c5a-99cb-d875fa67b5ea")
+		)
+		(instances
+			(project "battery-charger"
+				(path "/7876485e-db87-4332-b590-39e5e422cf56"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
